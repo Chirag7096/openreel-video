@@ -241,6 +241,8 @@ async def health():
     try:
         import torch
 
+import utils.transport
+import utils.session
         gpu_available = torch.cuda.is_available()
         gpu_name = torch.cuda.get_device_name(0) if gpu_available else None
     except ImportError:
